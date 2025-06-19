@@ -1,4 +1,13 @@
-# <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px" /> Hi, I'm Umit KACAR, PhD
+# Welcome! I'm Umit KACAR, PhD <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px">
+
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Turning+Ideas+into+Reality+💡;Building+the+Future+of+AI+🚀;One+Algorithm+at+a+Time+🧠" alt="Typing SVG" />
+</div>
+
+<div align="center">
+  <h3>🎯 Passionate about making AI accessible, efficient, and impactful for everyone</h3>
+  <p><i>"The best way to predict the future is to invent it" - Alan Kay</i></p>
+</div>
 
 <div align="center">
   <h2>🌟 Senior AI/ML Researcher & Engineer | Algorithm Innovator | Computer Vision & Biometrics Expert 🌟</h2>
@@ -22,7 +31,7 @@
 
 ## 🚀 About Me
 
-<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
+<img align="right" alt="ML Engineering" width="400" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true">
 
 I'm an **AI Researcher & Engineer** with **14+ years of AI/ML experience** (since 2011) and **7+ years in academia** (2 years Master's, 5+ years Doctorate) specializing in Machine Learning for Computer Vision applications. Expert in biometrics with focus on face and fingerprint detection, anti-spoofing and developing innovative algorithms, especially for mobile platforms.
 
@@ -373,11 +382,7 @@ Curated collection of Large Language Model resources, papers, and tools. Compreh
   <a href="https://scholar.google.com/citations?user=QoXPPocAAAAJ&hl=en&oi=ao"><img src="https://img.shields.io/badge/Publications-Research-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar"></a>
 </div>
 
-<!-- Snake animation -->
+<!-- Footer -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/umitkacar/umitkacar/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umitkacar/umitkacar/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/umitkacar/umitkacar/output/github-contribution-grid-snake.svg" width="800">
-  </picture>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
 </div>
