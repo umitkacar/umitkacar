@@ -276,7 +276,7 @@ I've delivered AI solutions across multiple sectors:
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=umitkacar&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=umitkacar&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </div>
 
 ## 📚 Research Publications
