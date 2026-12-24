@@ -13,7 +13,7 @@
 
 # Yaptığını kanıtlayan yapay zekâ ajanları geliştiriyorum
 
-Ben Ümit Kaçar. Yıllarca tek bir soruyla uğraştım: **bu gerçekten o kişi mi?** Cevabı kulakta, parmak izinde ve yüzde aradım. İstanbul Teknik Üniversitesi'ndeki doktoram, insanı kulağından tanımak üzerineydi.
+Ben **Dr. Ümit Kaçar** (Umit Kacar, PhD). Yıllarca tek bir soruyla uğraştım: **bu gerçekten o kişi mi?** Cevabı kulakta, parmak izinde ve yüzde aradım. İstanbul Teknik Üniversitesi'ndeki doktoram, insanı kulağından tanımak üzerineydi.
 
 Bugün yapay zekâ ajanlarına benzer bir soru soruyorum: **bunu gerçekten yaptın mı?** Bu sorudan iki ürün çıktı.
 
