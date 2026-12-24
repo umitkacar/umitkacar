@@ -13,7 +13,7 @@
 
 # I build AI agents that prove what they did
 
-I'm Ümit Kaçar. For years I worked on one question: **is this really the person?** I looked for the answer in ears, fingerprints and faces. My PhD at Istanbul Technical University was about recognising people by their ears.
+I'm **Dr. Ümit Kaçar** (Umit Kacar, PhD). For years I worked on one question: **is this really the person?** I looked for the answer in ears, fingerprints and faces. My PhD at Istanbul Technical University was about recognising people by their ears.
 
 Today I ask AI agents the same kind of question: **did you really do it?** Two products come out of that.
 
