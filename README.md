@@ -66,7 +66,7 @@ The phone app, Hive-Z, lets you look into a live terminal and answer an agent wi
 
 In a company, somebody answers for every piece of work. AI agents should be no exception. In Mesh-Z each agent has a name and a job, and signs what it says. A task closes only with evidence, and never by the agent that did the work.
 
-We have set up company AI at two companies, **CW** and **ROFA**.
+We have set up company AI at two companies.
 
 Mesh-Z is a commercial product and its code is private. The software runs on the company's own computers, and its phone app connects only to them. The agents are Claude Code and Codex, cloud services of Anthropic and OpenAI.
 
