@@ -66,7 +66,7 @@ Telefon uygulamasıyla canlı terminale bakar, ajana tek dokunuşla cevap verirs
 
 Bir şirkette her işin bir sorumlusu olur. Yapay zekâ ajanları da bunun dışında kalmamalı. Mesh-Z'de her ajanın bir adı ve bir görevi vardır; her ajan yazdığını imzalar. İş ancak kanıtla kapanır; işi yapan ajan kendi işini kapatamaz.
 
-Şirket yapay zekâsını iki şirkette kurduk: **CW** ve **ROFA**.
+Şirket yapay zekâsını iki şirkette kurduk.
 
 Mesh-Z ticari bir üründür, kodu kapalıdır. Yazılım şirketin kendi bilgisayarlarında çalışır, telefon uygulaması da yalnız onlara bağlanır. Ajanlar Claude Code ve Codex'tir; bunlar Anthropic ve OpenAI'ın bulut hizmetleridir.
 
